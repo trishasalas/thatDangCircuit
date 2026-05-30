@@ -1,0 +1,26 @@
+# Secrets — never commit
+.env
+.env.*
+!.env.example
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# Notebooks
+.ipynb_checkpoints/
+
+# Model weights & large artifacts (pull from HF, don't version)
+*.safetensors
+*.bin
+*.pt
+*.ckpt
+*.gguf
+
+# OS / editor
+.DS_Store
+.idea/
+.vscode/

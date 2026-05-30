@@ -1,0 +1,45 @@
+﻿#,compound,subcategory
+1,pressure_to_blood,Vitals
+2,rate_to_heart,Vitals
+3,oxygen_to_saturation,Vitals
+4,temperature_to_body,Vitals
+5,count_to_platelet,Lab/Diagnostics
+6,panel_to_metabolic,Lab/Diagnostics
+7,culture_to_blood,Lab/Diagnostics
+8,biopsy_to_tissue,Lab/Diagnostics
+9,resonance_to_magnetic,Imaging
+10,tomography_to_computed,Imaging
+11,ultrasound_to_doppler,Imaging
+12,angiography_to_coronary,Imaging
+13,embolism_to_pulmonary,Conditions
+14,fibrillation_to_atrial,Conditions
+15,sclerosis_to_multiple,Conditions
+16,stenosis_to_aortic,Conditions
+17,thrombosis_to_venous,Conditions
+18,edema_to_cerebral,Conditions
+19,insufficiency_to_renal,Conditions
+20,carcinoma_to_basal,Oncology
+21,metastasis_to_lymph,Oncology
+22,remission_to_complete,Oncology
+23,chemotherapy_to_adjuvant,Treatment
+24,infusion_to_intravenous,Treatment
+25,intubation_to_endotracheal,Treatment
+26,resection_to_surgical,Treatment
+27,anastomosis_to_bowel,Surgical
+28,catheterization_to_cardiac,Surgical
+29,arthroplasty_to_total,Surgical
+30,transplantation_to_organ,Surgical
+31,dosage_to_therapeutic,Pharmacology
+32,interaction_to_drug,Pharmacology
+33,resistance_to_antibiotic,Pharmacology
+34,absorption_to_gastrointestinal,Pharmacology
+35,clearance_to_creatinine,Pharmacology
+36,tract_to_respiratory,Anatomy
+37,cortex_to_cerebral,Anatomy
+38,ventricle_to_left,Anatomy
+39,membrane_to_mucous,Anatomy
+40,plexus_to_brachial,Anatomy
+41,consent_to_informed,Clinical Practice
+42,trial_to_clinical,Clinical Practice
+43,prognosis_to_patient,Clinical Practice
+44,triage_to_emergency,Clinical Practice

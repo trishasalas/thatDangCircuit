@@ -1,0 +1,9 @@
+label,max,mean,above_threshold,strong
+'sky_to_blue',0.9998,0.0732,61,22
+'water_to_cold',1.0,0.0633,46,19
+'cream_to_ice',0.9996,0.0865,71,30
+'jacket_to_life',0.9999,0.0742,64,25
+'cup_to_tea',0.9947,0.0998,104,29
+'room_to_living',1.0,0.07,50,20
+'coaster_to_roller',0.999,0.0769,79,25
+'bus_to_school',0.9999,0.0851,87,30

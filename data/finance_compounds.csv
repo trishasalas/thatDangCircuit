@@ -1,0 +1,45 @@
+﻿#,compound,subcategory
+1,flow_to_cash,Accounting
+2,sheet_to_balance,Accounting
+3,entry_to_journal,Accounting
+4,receivable_to_accounts,Accounting
+5,depreciation_to_accelerated,Accounting
+6,goodwill_to_impairment,Accounting
+7,amortization_to_schedule,Accounting
+8,yield_to_maturity,Fixed Income
+9,coupon_to_bond,Fixed Income
+10,spread_to_credit,Fixed Income
+11,duration_to_modified,Fixed Income
+12,swap_to_interest,Derivatives
+13,option_to_call,Derivatives
+14,futures_to_commodity,Derivatives
+15,hedge_to_currency,Derivatives
+16,volatility_to_implied,Derivatives
+17,collar_to_zero,Derivatives
+18,capitalization_to_market,Equities
+19,earnings_to_diluted,Equities
+20,ratio_to_price,Equities
+21,dividend_to_preferred,Equities
+22,buyback_to_share,Equities
+23,leverage_to_financial,Corporate Finance
+24,covenant_to_debt,Corporate Finance
+25,structure_to_capital,Corporate Finance
+26,acquisition_to_leveraged,Corporate Finance
+27,diligence_to_due,Corporate Finance
+28,offering_to_public,Corporate Finance
+29,liquidity_to_market,Markets
+30,arbitrage_to_statistical,Markets
+31,settlement_to_trade,Markets
+32,clearing_to_central,Markets
+33,margin_to_maintenance,Markets
+34,compliance_to_regulatory,Banking/Regulation
+35,reserve_to_fractional,Banking/Regulation
+36,adequacy_to_capital,Banking/Regulation
+37,laundering_to_money,Banking/Regulation
+38,underwriting_to_insurance,Banking/Regulation
+39,allocation_to_asset,Portfolio/Risk
+40,diversification_to_portfolio,Portfolio/Risk
+41,exposure_to_counterparty,Portfolio/Risk
+42,risk_to_systemic,Portfolio/Risk
+43,stress_to_test,Portfolio/Risk
+44,default_to_credit,Portfolio/Risk

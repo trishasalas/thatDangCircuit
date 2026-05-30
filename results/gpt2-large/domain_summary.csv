@@ -1,0 +1,10 @@
+label,max,mean,above_threshold,strong
+'interaction_to_keyboard',0.9998,0.0926,98,28
+'contrast_to_color',0.9999,0.1207,133,40
+'text_to_alt',1.0,0.1083,120,43
+'heading_to_section',0.9996,0.0897,78,31
+'alternative_to_text',0.9997,0.0964,96,34
+'description_to_audio',1.0,0.0901,84,32
+'language_to_sign',0.9999,0.0882,98,27
+'characteristics_to_sensory',1.0,0.0861,75,32
+'purpose_to_input',0.9941,0.1273,148,50
