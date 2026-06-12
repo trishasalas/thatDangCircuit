@@ -1,61 +1,55 @@
 """
-Extract per-head average binding from control_binding.xlsx
-for the blog visualization.
+Extract per-head average binding for the blog visualization.
+
+Sources the clean, regenerated GPT-2 XL binding CSVs in results/gpt2-xl/
+(produced by analysis/regenerate_gpt2_binding.py). No Excel / openpyxl and
+no cross-repo paths — everything is local and reproducible.
 """
-import openpyxl
-from collections import defaultdict
 import csv
+from collections import defaultdict
+from pathlib import Path
 
-WORKBOOK = "/Users/trishasalas/Repos/Research/thatDangCircuit/analysis/control_binding.xlsx"
+REPO_ROOT = Path(__file__).resolve().parents[1]
+XL_DIR = REPO_ROOT / "results" / "gpt2-xl"
+OUTPATH = REPO_ROOT / "analysis" / "head_binding_averages.csv"
 
-# Binding data sheets for GPT-2 XL (all domains + controls)
-SHEETS = [
-    "all_domain_binding",      # accessibility
-    "all_control_binding",     # controls
-    "all_medical_binding",     # medical
-    "all_finance_binding",     # finance
-    "all_legal_binding",       # legal
-]
-
+# condition tag (file suffix) -> domain label used in the output
 DOMAIN_MAP = {
-    "all_domain_binding": "accessibility",
-    "all_control_binding": "control",
-    "all_medical_binding": "medical",
-    "all_finance_binding": "finance",
-    "all_legal_binding": "legal",
+    "domain": "accessibility",
+    "control": "control",
+    "medical": "medical",
+    "finance": "finance",
+    "legal": "legal",
 }
-
-wb = openpyxl.load_workbook(WORKBOOK, data_only=True)
 
 # Collect all scores per (layer, head) per domain
 head_scores = defaultdict(lambda: defaultdict(list))  # (layer, head) -> domain -> [scores]
-head_scores_all = defaultdict(list)  # (layer, head) -> [all scores]
+head_scores_all = defaultdict(list)                   # (layer, head) -> [all scores]
 
-for sheet_name in SHEETS:
-    ws = wb[sheet_name]
-    domain = DOMAIN_MAP[sheet_name]
-    
-    for row in ws.iter_rows(min_row=2, values_only=True):  # skip header
-        compound, layer, head, score = row[:4]
-        if layer is not None and head is not None and score is not None:
-            key = (int(layer), int(head))
-            head_scores[key][domain].append(float(score))
-            head_scores_all[key].append(float(score))
+for cond, domain in DOMAIN_MAP.items():
+    path = XL_DIR / f"gpt2-xl_{cond}_binding.csv"
+    with open(path, newline="") as f:
+        for row in csv.DictReader(f):  # columns: compound, layer, head, score
+            layer, head, score = row["layer"], row["head"], row["score"]
+            if layer and head and score:
+                key = (int(layer), int(head))
+                head_scores[key][domain].append(float(score))
+                head_scores_all[key].append(float(score))
 
 # Calculate per-head averages
 results = []
 for (layer, head), scores in head_scores_all.items():
     avg = sum(scores) / len(scores)
-    
+
     # Per-domain averages
     domain_avgs = {}
     for domain in DOMAIN_MAP.values():
         d_scores = head_scores[(layer, head)].get(domain, [])
         domain_avgs[domain] = sum(d_scores) / len(d_scores) if d_scores else 0
-    
+
     # Check if "universal" (high average across ALL domains)
     min_domain_avg = min(domain_avgs.values()) if domain_avgs else 0
-    
+
     results.append({
         "layer": layer,
         "head": head,
@@ -80,7 +74,7 @@ for r in results[:20]:
 
 # Also print the known universal heads specifically
 print("\n\nKNOWN UNIVERSAL HEADS:")
-universal = [(9,7), (11,2), (12,21), (13,20), (14,12), (15,19)]
+universal = [(9, 7), (11, 2), (12, 21), (13, 20), (14, 12), (15, 19)]
 for layer, head in universal:
     r = next((x for x in results if x["layer"] == layer and x["head"] == head), None)
     if r:
@@ -92,13 +86,12 @@ for layer, head in universal:
         print(f"  L{layer}-H{head}: NOT FOUND")
 
 # Save full results as CSV
-outpath = "/Users/trishasalas/Repos/Research/thatDangCircuit/analysis/head_binding_averages.csv"
 fields = ["layer", "head", "avg_all", "min_domain_avg", "n_observations",
           "avg_accessibility", "avg_medical", "avg_legal", "avg_finance", "avg_control"]
-with open(outpath, "w", newline="") as f:
+with open(OUTPATH, "w", newline="") as f:
     writer = csv.DictWriter(f, fieldnames=fields)
     writer.writeheader()
     for r in results:
         writer.writerow({k: r.get(k, 0) for k in fields})
 
-print(f"\nFull results saved to {outpath}")
+print(f"\nFull results saved to {OUTPATH}")
