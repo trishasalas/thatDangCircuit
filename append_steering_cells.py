@@ -1,4 +1,4 @@
-"""Rebuild notebooks/exploration.ipynb as a clean, self-contained steering experiment.
+"""Rebuild notebooks/steering.ipynb as a clean, self-contained steering experiment.
 
 Drops all prior ablation cells, keeps only:
   - imports
@@ -13,7 +13,7 @@ import json
 import uuid
 from pathlib import Path
 
-NB_PATH = Path(__file__).parent / "notebooks" / "exploration.ipynb"
+NB_PATH = Path(__file__).parent / "notebooks" / "steering.ipynb"
 
 
 def md_cell(source: str) -> dict:

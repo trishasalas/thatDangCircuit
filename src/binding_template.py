@@ -55,7 +55,17 @@ def run_binding_analysis(model, pairs, threshold=0.2):
     summary = []
 
     for prompt, dest, source, label in pairs:
-        tokens = model.to_tokens(prompt)
+        # prepend_bos=True keeps token indices consistent across tokenizers:
+        # GPT-2 prepends <|endoftext|> by default, NeoX/Pythia does not. The
+        # dest/source indices in the pairs assume a BOS at position 0.
+        tokens = model.to_tokens(prompt, prepend_bos=True)
+        seq_len = tokens.shape[1]
+        if dest >= seq_len or source >= seq_len:
+            raise IndexError(
+                f"{label!r}: dest={dest}/source={source} out of range for "
+                f"{seq_len}-token prompt {prompt!r}. Token indices don't align "
+                f"with this model's tokenizer — re-verify with verify_tokens()."
+            )
         _, cache = model.run_with_cache(tokens)
 
         scores = np.zeros((model.cfg.n_layers, model.cfg.n_heads))
@@ -242,6 +252,78 @@ def save_summary_csv(summary, filepath):
             })
 
     print(f"Saved summary to {filepath}")
+
+
+# ── Collision-proof run + save ────────────────────────────────────────
+#
+# Filenames are DERIVED from (model_tag, condition), never hand-typed, and a
+# guard refuses to write if the loaded model doesn't have the layer count the
+# tag implies. This makes the old "medium data saved into the small folder"
+# bug structurally impossible: the model object has to agree with its label.
+
+MODEL_LAYERS = {
+    "gpt2-small": 12,
+    "gpt2-medium": 24,
+    "gpt2-large": 36,
+    "gpt2-xl": 48,
+    "pythia-1b": 16,
+    "pythia-2.8b": 32,
+}
+
+# Compounds whose hand-set token indices DON'T transfer across tokenizers:
+# GPT-2 (BPE) and Pythia (NeoX) segment these words differently, so a shared
+# (dest, source) index points at different word-pieces per model. Excluded from
+# the sweep so every model is compared on the identical 213-pair set.
+CROSS_TOKENIZER_EXCLUDED = {
+    "coaster_to_roller",
+    "entry_to_redundant",
+    "markup_to_semantic",
+    "count_to_platelet",
+    "resection_to_bowel",
+    "depreciation_to_accelerated",
+    "goodwill_to_impairment",
+}
+
+
+def drop_excluded(pairs):
+    """Filter out CROSS_TOKENIZER_EXCLUDED labels (4th tuple element)."""
+    return [p for p in pairs if p[3] not in CROSS_TOKENIZER_EXCLUDED]
+
+
+def run_and_save(model, model_tag, condition, pairs,
+                 results_dir=None, threshold=0.2):
+    """Run binding analysis and save self-identifying CSVs.
+
+    Writes:
+        {results_dir}/{model_tag}/{model_tag}_{condition}_binding.csv
+        {results_dir}/{model_tag}/{model_tag}_{condition}_summary.csv
+
+    results_dir defaults to the repo-root ``results/`` (resolved from this
+    file's location, NOT the cwd) so notebooks run from notebooks/<X>/ write
+    to the same place as scripts run from the repo root — avoiding the
+    relative-path scatter that produced notebooks/*/results/ duplicates.
+
+    Guard: if model_tag is a known size, the loaded model's n_layers MUST
+    match — otherwise we raise instead of mislabeling the output.
+    """
+    if results_dir is None:
+        repo_root = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+        results_dir = os.path.join(repo_root, "results")
+    expected = MODEL_LAYERS.get(model_tag)
+    if expected is not None and model.cfg.n_layers != expected:
+        raise ValueError(
+            f"Refusing to save: model_tag={model_tag!r} implies {expected} layers "
+            f"but the loaded model has {model.cfg.n_layers}. Wrong model loaded?"
+        )
+
+    scores, summary = run_binding_analysis(model, pairs, threshold)
+
+    outdir = os.path.join(results_dir, model_tag)
+    binding_path = os.path.join(outdir, f"{model_tag}_{condition}_binding.csv")
+    summary_path = os.path.join(outdir, f"{model_tag}_{condition}_summary.csv")
+    save_binding_csv(model, scores, binding_path, threshold)
+    save_summary_csv(summary, summary_path)
+    return scores, summary
 
 
 # ── Model Info ────────────────────────────────────────────────────────
