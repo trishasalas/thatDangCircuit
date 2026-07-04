@@ -56,3 +56,80 @@ rows go green on CHECKS, never on completion.
 - [ ] Regenerate analysis/head_binding_averages.csv from the final
       aggregates (closes DATA_AUDIT row 6 with provenance)
 - [ ] Fill in the removed pair names above
+
+---
+
+## 2026-07-04 — TL2 baseline: instrument provenance map + full-grid rerun
+
+### Why this entry exists
+TransformerLens 3 (TransformerBridge) has a genuine generation bug:
+degenerate output ("the same time the same time") on evaluative prompts,
+established by three-way comparison (raw HF / TL2 / TL3) on Pythia 2.8B,
+2026-06-28 — see tmlr DECISIONS entry of that date. TL2 confirmed the
+faithful wrapper; TL3 reserved for OLMo pending upstream fix. This repo's
+results were regenerated under TL3 (commit f121947), so the instrument
+question had to be settled here too.
+
+### Finding: binding measurements are instrument-robust
+Full TL2 rerun (2026-07-04, Colab A100) vs the committed TL3 baseline
+shows drift ≤ 1e-4 on binding scores (e.g. 0.5408→0.5409), a handful of
+rows per file, everything else byte-identical. Population-scale
+confirmation of the 06-28 spot check: the TransformerBridge defect
+invalidates GENERATION-derived outputs only (autoregressive compounding);
+single-forward-pass measurements — everything in results/ — are
+unaffected to the fourth decimal. The TL3 stain on this repo was
+cosmetic. Rule of thumb adopted: one forward pass, instrument-robust;
+anything with a loop, instrument-sensitive.
+
+### Instrument provenance map (results/ datable by commit range)
+- ≤ c4ef832 (initial commit): 2025-era data. CORRUPTED — see 2026-06-12
+  correction entry. Never restore from this stratum expecting clean data;
+  it is retained as provenance only.
+- f121947 .. c2d3819: TL3/TransformerBridge era (includes Harness v2
+  generation). Binding numbers valid per the drift finding above;
+  no generation-derived outputs exist in results/.
+- 2026-07-04 commit (this one): TL2 baseline, canonical going forward.
+
+### Scope expansion: full Pythia suite
+This morning's run expanded from the pending pythia-1b rerun to the FULL
+Pythia suite on Harness v2 batteries: 160m, 410m, 1b, 2.8b, 6.9b, 12b
+(untracked dirs now populated; pythia-1b Paper-1-era imports superseded).
+Grid is now 4 GPT-2 + 6 Pythia = 10 models. The 2026-06-12 open items
+remain UNCHECKED per the house rule (green on CHECKS, not completion):
+they close when audit_sources.py runs ALL GREEN over the new grid.
+
+### Scratchpad policy
+results/pivot_binding.xlsx deleted intentionally. Excel files are
+officially the scratchpad tier: untracked, disposable, no provenance.
+(Optional follow-through: add `*.xlsx` to .gitignore.) Canonical
+aggregates live as CSVs rebuilt by the pipeline, pending below.
+
+### Open items
+- [ ] Pin exact TL2 version in requirements.txt —
+      transformer-lens==2.17.0 (verified identical in Colab AND local,
+      2026-07-04, via importlib.metadata — the module exposes no
+      __version__, fittingly)
+      and stamp version into notebook output cells going forward
+- [ ] audit_sources.py over the full 10-model grid → ALL GREEN closes
+      this entry AND the 2026-06-12 open items (all_models + pivot
+      rebuild in CSV form, head_binding_averages regen)
+- [ ] Stash triage: two unnamed stashes on c2d3819 — inventory
+      (`git stash show --stat`) before any drop; may contain the
+      2026-07-03 backed-out TL2 experiment
+- [ ] Baseline commit: modified CSVs + six Pythia dirs + xlsx deletion +
+      docs/ + this entry, labeled `TL2 baseline: full binding rerun
+      post-TransformerBridge (10-model grid, drift ≤1e-4)`
+
+---
+
+## 2026-07-04 — Follow-up experimental path added (DRAFT)
+
+`docs/followup-path.md` added: five-phase post-TMLR design (repo rehab +
+DOI, rebaseline with random-head/positive-control/behavioral endpoints,
+redundancy-depth curve, Hydra direct-vs-total decomposition, LEACE-style
+subspace erasure, OLMo developmental port). Status DRAFT — every phase
+carries an empty ⟦PREDICT⟧ slot; slots are filled and committed BEFORE
+any phase runs, per house pre-registration practice. Phase 0 doubles as
+G5 prep (public repo + Zenodo DOI) and gates TMLR submission; Phases 1–5
+wait behind the TMLR freeze. Semantics pending Trisha's red pen,
+especially the Phase 5 developmental-redundancy prediction.

@@ -386,7 +386,7 @@ juice_to_orange,3,3,0.919
 juice_to_orange,3,5,0.5195
 juice_to_orange,3,10,0.4026
 juice_to_orange,3,13,0.535
-juice_to_orange,3,15,0.5408
+juice_to_orange,3,15,0.5409
 juice_to_orange,4,2,0.5938
 juice_to_orange,4,4,0.4942
 juice_to_orange,4,10,0.2382
@@ -477,7 +477,7 @@ tree_to_palm,3,11,0.2637
 tree_to_palm,3,13,0.7678
 tree_to_palm,3,15,0.402
 tree_to_palm,4,2,0.4582
-tree_to_palm,4,4,0.4391
+tree_to_palm,4,4,0.4392
 tree_to_palm,4,10,0.2519
 tree_to_palm,4,11,0.3094
 tree_to_palm,4,12,0.4824
@@ -513,7 +513,7 @@ storm_to_thunder,3,3,0.557
 storm_to_thunder,3,6,0.2164
 storm_to_thunder,3,10,0.2268
 storm_to_thunder,3,13,0.7535
-storm_to_thunder,3,15,0.2016
+storm_to_thunder,3,15,0.2015
 storm_to_thunder,4,1,0.2387
 storm_to_thunder,4,4,0.3988
 storm_to_thunder,4,5,0.2381

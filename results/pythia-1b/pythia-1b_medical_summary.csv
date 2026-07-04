@@ -7,7 +7,7 @@ panel_to_metabolic,0.9854,0.0987,17,7
 infection_to_bacterial,0.9978,0.0966,16,4
 resonance_to_magnetic,0.9998,0.1081,15,8
 sclerosis_to_multiple,0.9996,0.1179,19,10
-remission_to_complete,0.9805,0.0773,14,4
+remission_to_complete,0.9806,0.0773,14,4
 transplant_to_organ,0.9649,0.0964,20,8
 dosage_to_therapeutic,0.9978,0.1211,23,8
 interaction_to_drug,0.9979,0.1237,22,11

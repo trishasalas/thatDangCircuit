@@ -1097,7 +1097,7 @@ transplant_to_organ,14,19,0.9331
 transplant_to_organ,14,20,0.3071
 transplant_to_organ,15,1,0.7835
 transplant_to_organ,15,19,0.9992
-transplant_to_organ,16,0,0.7222
+transplant_to_organ,16,0,0.7221
 transplant_to_organ,16,5,0.4004
 transplant_to_organ,18,1,0.2728
 transplant_to_organ,19,15,0.2466
@@ -1198,7 +1198,7 @@ dosage_to_therapeutic,10,17,0.6084
 dosage_to_therapeutic,10,24,0.4883
 dosage_to_therapeutic,11,0,0.2929
 dosage_to_therapeutic,11,2,0.9945
-dosage_to_therapeutic,11,6,0.6986
+dosage_to_therapeutic,11,6,0.6987
 dosage_to_therapeutic,11,20,0.4954
 dosage_to_therapeutic,12,18,0.2083
 dosage_to_therapeutic,12,21,0.9989
@@ -1751,7 +1751,7 @@ tract_to_respiratory,19,14,0.2091
 tract_to_respiratory,20,4,0.2304
 tract_to_respiratory,20,21,0.5127
 tract_to_respiratory,20,24,0.427
-tract_to_respiratory,21,10,0.4778
+tract_to_respiratory,21,10,0.4779
 tract_to_respiratory,21,12,0.2485
 tract_to_respiratory,21,17,0.2552
 tract_to_respiratory,21,18,0.2714
@@ -1784,7 +1784,7 @@ tract_to_respiratory,39,1,0.2618
 tract_to_respiratory,39,15,0.3294
 tract_to_respiratory,40,22,0.2174
 tract_to_respiratory,41,12,0.2269
-tract_to_respiratory,42,13,0.2789
+tract_to_respiratory,42,13,0.2788
 tract_to_respiratory,42,19,0.4555
 tract_to_respiratory,42,20,0.2089
 tract_to_respiratory,42,23,0.2065
@@ -2311,7 +2311,7 @@ pain_to_chest,8,10,0.9697
 pain_to_chest,8,15,0.3893
 pain_to_chest,9,7,0.9902
 pain_to_chest,9,10,0.688
-pain_to_chest,9,11,0.5117
+pain_to_chest,9,11,0.5116
 pain_to_chest,9,13,0.4866
 pain_to_chest,10,2,0.832
 pain_to_chest,10,9,0.2215
@@ -3028,7 +3028,7 @@ clot_to_blood,5,22,0.6152
 clot_to_blood,5,23,0.6852
 clot_to_blood,5,24,0.6411
 clot_to_blood,6,1,0.8469
-clot_to_blood,6,4,0.3643
+clot_to_blood,6,4,0.3644
 clot_to_blood,6,9,0.3668
 clot_to_blood,6,11,0.2353
 clot_to_blood,6,21,0.3915
@@ -3039,7 +3039,7 @@ clot_to_blood,7,11,0.6708
 clot_to_blood,7,12,0.9142
 clot_to_blood,7,17,0.8096
 clot_to_blood,7,18,0.3966
-clot_to_blood,7,19,0.582
+clot_to_blood,7,19,0.5821
 clot_to_blood,7,22,0.2162
 clot_to_blood,8,4,0.4306
 clot_to_blood,8,5,0.3559
@@ -3213,7 +3213,7 @@ growth_to_tumor,15,1,0.7602
 growth_to_tumor,15,6,0.2137
 growth_to_tumor,15,19,0.9996
 growth_to_tumor,16,0,0.5381
-growth_to_tumor,16,2,0.2171
+growth_to_tumor,16,2,0.217
 growth_to_tumor,16,5,0.3854
 growth_to_tumor,16,6,0.2673
 growth_to_tumor,17,4,0.2481

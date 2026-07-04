@@ -207,7 +207,7 @@ panel_to_metabolic,9,15,0.7466
 panel_to_metabolic,10,5,0.2378
 panel_to_metabolic,11,6,0.4695
 panel_to_metabolic,12,8,0.221
-panel_to_metabolic,13,3,0.502
+panel_to_metabolic,13,3,0.5021
 panel_to_metabolic,14,3,0.2177
 panel_to_metabolic,17,11,0.2668
 panel_to_metabolic,18,3,0.4437
@@ -676,7 +676,7 @@ cortex_to_cerebral,5,15,0.2869
 cortex_to_cerebral,6,7,0.9182
 cortex_to_cerebral,6,14,0.2567
 cortex_to_cerebral,7,12,0.2716
-cortex_to_cerebral,8,1,0.3795
+cortex_to_cerebral,8,1,0.3796
 cortex_to_cerebral,8,6,0.2712
 cortex_to_cerebral,8,15,0.5041
 cortex_to_cerebral,9,15,0.3301
@@ -698,7 +698,7 @@ consent_to_informed,3,3,0.4155
 consent_to_informed,3,4,0.2158
 consent_to_informed,3,6,0.285
 consent_to_informed,3,8,0.5524
-consent_to_informed,3,10,0.2601
+consent_to_informed,3,10,0.2602
 consent_to_informed,3,11,0.3181
 consent_to_informed,3,13,0.7227
 consent_to_informed,3,15,0.7287
@@ -761,7 +761,7 @@ damage_to_nerve,0,5,0.3294
 damage_to_nerve,0,9,0.4592
 damage_to_nerve,0,10,0.3969
 damage_to_nerve,1,14,0.2909
-damage_to_nerve,2,3,0.4351
+damage_to_nerve,2,3,0.435
 damage_to_nerve,2,4,0.351
 damage_to_nerve,2,5,0.3867
 damage_to_nerve,2,9,0.485
@@ -908,7 +908,7 @@ stem_to_brain,5,11,0.9998
 stem_to_brain,6,7,0.5596
 stem_to_brain,8,15,0.3189
 stem_to_brain,9,15,0.6239
-stem_to_brain,10,5,0.4276
+stem_to_brain,10,5,0.4275
 stem_to_brain,10,12,0.3649
 stem_to_brain,11,9,0.3201
 stem_to_brain,15,1,0.2709
@@ -1083,11 +1083,11 @@ clot_to_blood,5,12,0.2353
 clot_to_blood,5,13,0.2523
 clot_to_blood,6,7,0.9847
 clot_to_blood,6,14,0.2866
-clot_to_blood,8,1,0.2343
+clot_to_blood,8,1,0.2342
 clot_to_blood,9,15,0.4176
 clot_to_blood,10,5,0.2866
 clot_to_blood,18,3,0.4421
-clot_to_blood,21,1,0.336
+clot_to_blood,21,1,0.3359
 growth_to_tumor,0,5,0.2057
 growth_to_tumor,0,6,0.2308
 growth_to_tumor,0,9,0.3297
@@ -1215,7 +1215,7 @@ response_to_immune,5,11,0.9954
 response_to_immune,6,7,0.9705
 response_to_immune,6,12,0.2107
 response_to_immune,6,14,0.4454
-response_to_immune,7,6,0.2257
+response_to_immune,7,6,0.2256
 response_to_immune,8,1,0.7134
 response_to_immune,8,6,0.6616
 response_to_immune,8,15,0.4061

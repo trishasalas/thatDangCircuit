@@ -34,7 +34,7 @@ interaction_to_keyboard,5,14,0.6727
 interaction_to_keyboard,5,15,0.3367
 interaction_to_keyboard,6,1,0.6575
 interaction_to_keyboard,6,2,0.9356
-interaction_to_keyboard,6,5,0.4173
+interaction_to_keyboard,6,5,0.4174
 interaction_to_keyboard,6,9,0.2927
 interaction_to_keyboard,6,16,0.827
 interaction_to_keyboard,7,4,0.3661
@@ -161,7 +161,7 @@ contrast_to_color,6,18,0.2466
 contrast_to_color,7,3,0.5187
 contrast_to_color,7,4,0.2178
 contrast_to_color,7,6,0.5198
-contrast_to_color,7,8,0.6569
+contrast_to_color,7,8,0.6568
 contrast_to_color,7,14,0.7429
 contrast_to_color,7,15,0.5919
 contrast_to_color,8,5,0.2742
@@ -753,7 +753,7 @@ characteristics_to_sensory,9,17,0.8005
 characteristics_to_sensory,10,7,0.792
 characteristics_to_sensory,10,13,0.9662
 characteristics_to_sensory,10,14,0.3764
-characteristics_to_sensory,11,4,0.2807
+characteristics_to_sensory,11,4,0.2806
 characteristics_to_sensory,11,5,0.2784
 characteristics_to_sensory,12,2,0.478
 characteristics_to_sensory,12,12,0.999
@@ -981,7 +981,7 @@ indicator_to_focus,7,15,0.6469
 indicator_to_focus,7,17,0.2869
 indicator_to_focus,8,3,0.2809
 indicator_to_focus,8,7,0.8165
-indicator_to_focus,8,9,0.9721
+indicator_to_focus,8,9,0.972
 indicator_to_focus,8,13,0.6391
 indicator_to_focus,9,3,0.5398
 indicator_to_focus,9,13,0.3
@@ -1281,7 +1281,7 @@ movement_to_drag,3,1,0.7085
 movement_to_drag,3,3,0.2186
 movement_to_drag,3,4,0.2736
 movement_to_drag,3,8,0.4425
-movement_to_drag,3,11,0.2639
+movement_to_drag,3,11,0.2638
 movement_to_drag,3,14,0.2155
 movement_to_drag,3,15,0.3588
 movement_to_drag,3,18,0.3439
@@ -1364,7 +1364,7 @@ movement_to_drag,23,11,0.3537
 movement_to_drag,24,2,0.213
 movement_to_drag,24,6,0.2304
 movement_to_drag,24,12,0.6621
-movement_to_drag,24,19,0.2706
+movement_to_drag,24,19,0.2705
 movement_to_drag,27,8,0.4405
 movement_to_drag,28,13,0.4018
 movement_to_drag,28,18,0.2094
@@ -1502,7 +1502,7 @@ help_to_consistent,6,5,0.418
 help_to_consistent,6,6,0.2617
 help_to_consistent,6,16,0.3727
 help_to_consistent,7,0,0.4216
-help_to_consistent,7,1,0.6154
+help_to_consistent,7,1,0.6155
 help_to_consistent,7,15,0.203
 help_to_consistent,8,7,0.4707
 help_to_consistent,8,9,0.6346
@@ -1531,7 +1531,7 @@ help_to_consistent,14,10,0.2577
 help_to_consistent,14,12,0.4774
 help_to_consistent,15,3,0.305
 help_to_consistent,15,11,0.292
-help_to_consistent,15,15,0.4426
+help_to_consistent,15,15,0.4427
 help_to_consistent,15,19,0.7896
 help_to_consistent,16,1,0.6172
 help_to_consistent,16,12,0.3136
@@ -1834,7 +1834,7 @@ message_to_status,9,16,0.3115
 message_to_status,9,17,0.6893
 message_to_status,10,7,0.9819
 message_to_status,10,13,0.5514
-message_to_status,11,5,0.672
+message_to_status,11,5,0.6719
 message_to_status,11,7,0.261
 message_to_status,12,12,0.9998
 message_to_status,13,0,0.5366
@@ -2637,7 +2637,7 @@ region_to_live,14,1,1.0
 region_to_live,14,2,0.4268
 region_to_live,14,10,0.3487
 region_to_live,14,17,0.6695
-region_to_live,15,2,0.5203
+region_to_live,15,2,0.5202
 region_to_live,15,7,0.6588
 region_to_live,15,11,0.2358
 region_to_live,15,19,0.9244
@@ -2931,7 +2931,7 @@ grid_to_tree,6,5,0.576
 grid_to_tree,6,6,0.2708
 grid_to_tree,6,16,0.8403
 grid_to_tree,7,4,0.3902
-grid_to_tree,7,6,0.2638
+grid_to_tree,7,6,0.2639
 grid_to_tree,7,7,0.2669
 grid_to_tree,7,10,0.2078
 grid_to_tree,8,7,0.3103
@@ -3064,7 +3064,7 @@ bar_to_menu,18,13,0.2532
 bar_to_menu,23,11,0.3258
 bar_to_menu,24,2,0.339
 bar_to_menu,24,6,0.2081
-bar_to_menu,24,12,0.2229
+bar_to_menu,24,12,0.223
 bar_to_menu,27,8,0.5863
 bar_to_menu,27,18,0.2603
 bar_to_menu,28,13,0.2262
@@ -3946,7 +3946,7 @@ vision_to_low,12,12,0.9993
 vision_to_low,12,19,0.3865
 vision_to_low,13,10,0.9982
 vision_to_low,14,1,1.0
-vision_to_low,14,5,0.2925
+vision_to_low,14,5,0.2926
 vision_to_low,14,18,0.2181
 vision_to_low,15,19,0.9527
 vision_to_low,16,14,0.2686

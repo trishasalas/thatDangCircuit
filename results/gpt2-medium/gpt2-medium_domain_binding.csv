@@ -239,7 +239,7 @@ alternative_to_text,20,2,0.2619
 alternative_to_text,21,1,0.5459
 alternative_to_text,21,6,0.6361
 alternative_to_text,23,8,0.604
-alternative_to_text,23,11,0.5842
+alternative_to_text,23,11,0.5841
 alternative_to_text,23,13,0.4624
 description_to_audio,0,5,0.32
 description_to_audio,1,14,0.2083
@@ -377,7 +377,7 @@ characteristics_to_sensory,13,11,0.4036
 characteristics_to_sensory,14,3,0.2508
 characteristics_to_sensory,15,1,0.2042
 characteristics_to_sensory,15,5,0.2219
-characteristics_to_sensory,15,10,0.2138
+characteristics_to_sensory,15,10,0.2137
 characteristics_to_sensory,18,3,0.6376
 characteristics_to_sensory,20,2,0.2651
 purpose_to_input,0,5,0.2208
@@ -522,7 +522,7 @@ size_to_target,11,6,0.3251
 size_to_target,13,3,0.5019
 size_to_target,14,3,0.3786
 size_to_target,14,8,0.3203
-size_to_target,18,1,0.2475
+size_to_target,18,1,0.2474
 size_to_target,18,3,0.3964
 size_to_target,20,2,0.308
 size_to_target,21,1,0.6547
@@ -691,7 +691,7 @@ help_to_consistent,9,10,0.5669
 help_to_consistent,10,15,0.4968
 help_to_consistent,11,2,0.3531
 help_to_consistent,11,6,0.2114
-help_to_consistent,12,8,0.7902
+help_to_consistent,12,8,0.7903
 help_to_consistent,13,5,0.7897
 help_to_consistent,14,1,0.2214
 help_to_consistent,14,3,0.3669
@@ -1237,7 +1237,7 @@ panel_to_tab,4,11,0.4637
 panel_to_tab,4,12,0.4268
 panel_to_tab,4,13,0.9985
 panel_to_tab,5,2,0.373
-panel_to_tab,5,4,0.3389
+panel_to_tab,5,4,0.3388
 panel_to_tab,5,7,0.2123
 panel_to_tab,5,9,0.3146
 panel_to_tab,5,11,0.9998
@@ -1763,7 +1763,7 @@ region_to_landmark,4,5,0.3145
 region_to_landmark,4,7,0.2841
 region_to_landmark,4,12,0.2689
 region_to_landmark,4,13,0.9971
-region_to_landmark,5,2,0.7944
+region_to_landmark,5,2,0.7945
 region_to_landmark,5,7,0.2635
 region_to_landmark,5,11,0.9999
 region_to_landmark,6,7,0.7708
@@ -2088,7 +2088,7 @@ design_to_responsive,8,1,0.7843
 design_to_responsive,8,6,0.6086
 design_to_responsive,9,15,0.714
 design_to_responsive,10,5,0.2068
-design_to_responsive,10,11,0.3316
+design_to_responsive,10,11,0.3317
 design_to_responsive,11,12,0.2059
 design_to_responsive,12,8,0.2357
 design_to_responsive,13,3,0.6699

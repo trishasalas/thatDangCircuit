@@ -147,7 +147,7 @@ protection_to_equal,2,12,0.3044
 protection_to_equal,2,15,0.2148
 protection_to_equal,2,18,0.2639
 protection_to_equal,2,19,0.8567
-protection_to_equal,3,3,0.7071
+protection_to_equal,3,3,0.707
 protection_to_equal,3,4,0.2282
 protection_to_equal,3,5,0.7393
 protection_to_equal,3,6,0.9537
@@ -229,7 +229,7 @@ protection_to_equal,32,2,0.5481
 protection_to_equal,39,1,0.3644
 protection_to_equal,45,22,0.2295
 protection_to_equal,46,3,0.3375
-protection_to_equal,47,0,0.368
+protection_to_equal,47,0,0.3681
 protection_to_equal,47,4,0.4522
 protection_to_equal,47,6,0.3175
 protection_to_equal,47,9,0.2238
@@ -976,7 +976,7 @@ plea_to_guilty,1,6,0.3065
 plea_to_guilty,1,7,0.4044
 plea_to_guilty,1,10,0.2152
 plea_to_guilty,1,14,0.2811
-plea_to_guilty,1,17,0.6636
+plea_to_guilty,1,17,0.6635
 plea_to_guilty,1,18,0.3925
 plea_to_guilty,1,21,0.2384
 plea_to_guilty,2,2,0.2596
@@ -1550,7 +1550,7 @@ custody_to_joint,2,7,0.3852
 custody_to_joint,2,10,0.2305
 custody_to_joint,2,11,0.5614
 custody_to_joint,2,12,0.3115
-custody_to_joint,2,15,0.4578
+custody_to_joint,2,15,0.4577
 custody_to_joint,2,19,0.5126
 custody_to_joint,2,20,0.3278
 custody_to_joint,3,3,0.2282
@@ -1562,7 +1562,7 @@ custody_to_joint,3,20,0.2296
 custody_to_joint,4,13,0.4176
 custody_to_joint,4,15,0.5036
 custody_to_joint,4,20,0.5734
-custody_to_joint,4,21,0.756
+custody_to_joint,4,21,0.7561
 custody_to_joint,5,11,0.2677
 custody_to_joint,5,18,0.5353
 custody_to_joint,5,22,0.281
@@ -1619,7 +1619,7 @@ custody_to_joint,33,7,0.3596
 custody_to_joint,34,22,0.3617
 custody_to_joint,35,6,0.2689
 custody_to_joint,39,1,0.2679
-custody_to_joint,41,12,0.2266
+custody_to_joint,41,12,0.2267
 custody_to_joint,42,20,0.3955
 custody_to_joint,43,7,0.3012
 custody_to_joint,44,2,0.3451
@@ -1696,7 +1696,7 @@ breach_to_material,8,15,0.2356
 breach_to_material,9,1,0.4648
 breach_to_material,9,6,0.411
 breach_to_material,9,7,0.9862
-breach_to_material,9,10,0.7102
+breach_to_material,9,10,0.7101
 breach_to_material,9,18,0.2943
 breach_to_material,10,10,0.9591
 breach_to_material,10,15,0.3822
@@ -2091,7 +2091,7 @@ performance_to_specific,7,11,0.7478
 performance_to_specific,7,12,0.2703
 performance_to_specific,7,16,0.3877
 performance_to_specific,7,19,0.9041
-performance_to_specific,7,20,0.2057
+performance_to_specific,7,20,0.2058
 performance_to_specific,7,24,0.2803
 performance_to_specific,8,0,0.8529
 performance_to_specific,8,4,0.2501
@@ -2686,7 +2686,7 @@ motion_to_summary,10,13,0.3461
 motion_to_summary,10,16,0.2481
 motion_to_summary,10,17,0.6571
 motion_to_summary,10,24,0.5985
-motion_to_summary,11,0,0.4187
+motion_to_summary,11,0,0.4186
 motion_to_summary,11,2,0.9978
 motion_to_summary,11,6,0.3002
 motion_to_summary,11,20,0.8022
@@ -3522,7 +3522,7 @@ standing_to_legal,10,24,0.6262
 standing_to_legal,11,0,0.2198
 standing_to_legal,11,1,0.5294
 standing_to_legal,11,2,0.9961
-standing_to_legal,11,20,0.5078
+standing_to_legal,11,20,0.5079
 standing_to_legal,11,22,0.2166
 standing_to_legal,12,3,0.2101
 standing_to_legal,12,21,1.0
@@ -3618,7 +3618,7 @@ precedent_to_binding,5,18,0.6648
 precedent_to_binding,5,22,0.6119
 precedent_to_binding,6,1,0.5415
 precedent_to_binding,6,4,0.8157
-precedent_to_binding,6,14,0.33
+precedent_to_binding,6,14,0.3299
 precedent_to_binding,6,19,0.3119
 precedent_to_binding,6,20,0.4025
 precedent_to_binding,6,21,0.336
@@ -3675,7 +3675,7 @@ precedent_to_binding,17,24,0.3691
 precedent_to_binding,18,1,0.537
 precedent_to_binding,18,15,0.4541
 precedent_to_binding,19,2,0.4074
-precedent_to_binding,19,11,0.4316
+precedent_to_binding,19,11,0.4315
 precedent_to_binding,20,24,0.683
 precedent_to_binding,22,5,0.7418
 precedent_to_binding,22,8,0.2033
@@ -5197,7 +5197,7 @@ cause_to_probable,11,0,0.5159
 cause_to_probable,11,2,0.8788
 cause_to_probable,11,6,0.2558
 cause_to_probable,11,20,0.2198
-cause_to_probable,11,22,0.6995
+cause_to_probable,11,22,0.6994
 cause_to_probable,12,17,0.2467
 cause_to_probable,12,21,0.9999
 cause_to_probable,12,24,0.7028

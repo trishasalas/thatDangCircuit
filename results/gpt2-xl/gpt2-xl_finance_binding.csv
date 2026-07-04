@@ -1736,7 +1736,7 @@ collar_to_zero,30,7,0.7527
 collar_to_zero,31,16,0.3592
 collar_to_zero,32,2,0.25
 collar_to_zero,34,3,0.2078
-collar_to_zero,34,22,0.2128
+collar_to_zero,34,22,0.2129
 collar_to_zero,39,1,0.2675
 collar_to_zero,39,18,0.2537
 collar_to_zero,40,22,0.2754
@@ -1911,7 +1911,7 @@ ratio_to_price,2,7,0.2889
 ratio_to_price,2,10,0.2576
 ratio_to_price,2,11,0.2219
 ratio_to_price,2,15,0.2173
-ratio_to_price,2,19,0.5348
+ratio_to_price,2,19,0.5347
 ratio_to_price,2,23,0.2715
 ratio_to_price,3,0,0.3204
 ratio_to_price,3,1,0.2329
@@ -1956,7 +1956,7 @@ ratio_to_price,7,19,0.9499
 ratio_to_price,8,4,0.5911
 ratio_to_price,8,5,0.4921
 ratio_to_price,8,6,0.8884
-ratio_to_price,8,10,0.3034
+ratio_to_price,8,10,0.3035
 ratio_to_price,8,15,0.3063
 ratio_to_price,9,7,0.8719
 ratio_to_price,9,10,0.8124
@@ -2671,7 +2671,7 @@ offering_to_public,8,17,0.2594
 offering_to_public,9,2,0.2104
 offering_to_public,9,7,0.9926
 offering_to_public,9,10,0.3898
-offering_to_public,9,13,0.6872
+offering_to_public,9,13,0.6871
 offering_to_public,9,16,0.2097
 offering_to_public,9,18,0.4702
 offering_to_public,10,10,0.6266
@@ -2679,7 +2679,7 @@ offering_to_public,11,2,0.9236
 offering_to_public,11,20,0.2892
 offering_to_public,12,21,0.9999
 offering_to_public,13,20,0.9794
-offering_to_public,14,10,0.6202
+offering_to_public,14,10,0.6201
 offering_to_public,14,12,0.9999
 offering_to_public,14,15,0.2535
 offering_to_public,14,19,0.3079
@@ -3335,7 +3335,7 @@ compliance_to_regulatory,11,1,0.2522
 compliance_to_regulatory,11,2,0.9667
 compliance_to_regulatory,11,20,0.6722
 compliance_to_regulatory,12,21,0.9966
-compliance_to_regulatory,13,5,0.2753
+compliance_to_regulatory,13,5,0.2754
 compliance_to_regulatory,13,20,0.9985
 compliance_to_regulatory,14,8,0.2462
 compliance_to_regulatory,14,10,0.9174
@@ -3441,7 +3441,7 @@ laundering_to_money,8,6,0.9326
 laundering_to_money,8,10,0.5129
 laundering_to_money,8,15,0.6011
 laundering_to_money,8,22,0.3648
-laundering_to_money,8,24,0.2703
+laundering_to_money,8,24,0.2702
 laundering_to_money,9,4,0.2002
 laundering_to_money,9,7,0.9247
 laundering_to_money,9,10,0.6426
@@ -4530,7 +4530,7 @@ market_to_bull,14,5,0.5589
 market_to_bull,14,10,0.608
 market_to_bull,14,11,0.3355
 market_to_bull,14,12,1.0
-market_to_bull,14,15,0.3749
+market_to_bull,14,15,0.375
 market_to_bull,14,20,0.7581
 market_to_bull,15,1,0.5907
 market_to_bull,15,7,0.4484
@@ -4714,7 +4714,7 @@ shelter_to_tax,7,9,0.2838
 shelter_to_tax,7,11,0.83
 shelter_to_tax,7,12,0.6072
 shelter_to_tax,7,13,0.3617
-shelter_to_tax,7,15,0.3371
+shelter_to_tax,7,15,0.3372
 shelter_to_tax,7,19,0.6382
 shelter_to_tax,7,22,0.2667
 shelter_to_tax,8,4,0.3015
@@ -4731,7 +4731,7 @@ shelter_to_tax,9,17,0.3466
 shelter_to_tax,9,18,0.2021
 shelter_to_tax,10,10,0.5224
 shelter_to_tax,10,16,0.4162
-shelter_to_tax,10,24,0.5469
+shelter_to_tax,10,24,0.547
 shelter_to_tax,11,1,0.4389
 shelter_to_tax,11,2,0.9778
 shelter_to_tax,12,4,0.2649

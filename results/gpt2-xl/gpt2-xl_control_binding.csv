@@ -552,7 +552,7 @@ bus_to_school,0,15,0.417
 bus_to_school,0,22,0.2633
 bus_to_school,1,6,0.2098
 bus_to_school,1,7,0.2278
-bus_to_school,1,10,0.235
+bus_to_school,1,10,0.2351
 bus_to_school,1,15,0.3273
 bus_to_school,1,16,0.2559
 bus_to_school,1,18,0.2185
@@ -2512,7 +2512,7 @@ clock_to_alarm,9,7,0.9955
 clock_to_alarm,9,10,0.9246
 clock_to_alarm,9,11,0.238
 clock_to_alarm,9,13,0.7853
-clock_to_alarm,9,16,0.3052
+clock_to_alarm,9,16,0.3053
 clock_to_alarm,9,18,0.6273
 clock_to_alarm,10,2,0.2541
 clock_to_alarm,10,10,0.8146
@@ -3228,7 +3228,7 @@ shop_to_coffee,14,19,0.8325
 shop_to_coffee,14,20,0.5243
 shop_to_coffee,15,1,0.4204
 shop_to_coffee,15,19,0.9997
-shop_to_coffee,16,5,0.4892
+shop_to_coffee,16,5,0.4891
 shop_to_coffee,18,1,0.5886
 shop_to_coffee,19,15,0.2031
 shop_to_coffee,20,21,0.5585
@@ -3599,7 +3599,7 @@ name_to_user,34,22,0.2274
 name_to_user,37,18,0.2995
 name_to_user,39,18,0.2186
 name_to_user,42,19,0.2249
-name_to_user,43,7,0.3715
+name_to_user,43,7,0.3714
 name_to_user,47,9,0.2076
 supply_to_power,0,6,0.226
 supply_to_power,0,9,0.2299
@@ -3823,7 +3823,7 @@ throat_to_sore,4,21,0.8699
 throat_to_sore,5,0,0.4758
 throat_to_sore,5,9,0.2617
 throat_to_sore,5,12,0.4137
-throat_to_sore,5,14,0.3719
+throat_to_sore,5,14,0.3718
 throat_to_sore,5,18,0.3365
 throat_to_sore,5,22,0.6621
 throat_to_sore,6,1,0.6768

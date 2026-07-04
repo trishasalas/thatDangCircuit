@@ -225,7 +225,7 @@ spread_to_credit,2,5,0.7088
 spread_to_credit,2,9,0.4349
 spread_to_credit,2,10,0.3161
 spread_to_credit,2,15,0.6961
-spread_to_credit,3,2,0.7119
+spread_to_credit,3,2,0.712
 spread_to_credit,3,3,0.3356
 spread_to_credit,3,6,0.3777
 spread_to_credit,3,9,0.4753
@@ -578,7 +578,7 @@ collar_to_zero,3,13,0.777
 collar_to_zero,3,15,0.5812
 collar_to_zero,4,1,0.222
 collar_to_zero,4,2,0.4415
-collar_to_zero,4,4,0.4613
+collar_to_zero,4,4,0.4612
 collar_to_zero,4,7,0.3551
 collar_to_zero,4,11,0.693
 collar_to_zero,4,13,1.0
@@ -1347,7 +1347,7 @@ test_to_stress,8,6,0.4012
 test_to_stress,9,15,0.5975
 test_to_stress,10,5,0.2199
 test_to_stress,10,10,0.2773
-test_to_stress,13,3,0.878
+test_to_stress,13,3,0.8781
 test_to_stress,18,3,0.3897
 test_to_stress,21,1,0.2074
 default_to_credit,0,4,0.278
@@ -1510,7 +1510,7 @@ market_to_bear,2,4,0.3694
 market_to_bear,2,5,0.4849
 market_to_bear,2,8,0.8502
 market_to_bear,2,9,0.2957
-market_to_bear,2,10,0.2354
+market_to_bear,2,10,0.2355
 market_to_bear,2,11,0.2239
 market_to_bear,2,15,0.6572
 market_to_bear,3,2,0.737
@@ -1716,7 +1716,7 @@ rate_to_prime,3,2,0.6849
 rate_to_prime,3,3,0.9196
 rate_to_prime,3,6,0.2614
 rate_to_prime,3,8,0.2483
-rate_to_prime,3,10,0.3815
+rate_to_prime,3,10,0.3814
 rate_to_prime,3,13,0.7014
 rate_to_prime,3,15,0.4656
 rate_to_prime,4,1,0.5128
@@ -1748,7 +1748,7 @@ policy_to_fiscal,2,4,0.3596
 policy_to_fiscal,2,5,0.5025
 policy_to_fiscal,2,8,0.3039
 policy_to_fiscal,2,9,0.3712
-policy_to_fiscal,2,11,0.2131
+policy_to_fiscal,2,11,0.213
 policy_to_fiscal,2,15,0.553
 policy_to_fiscal,3,0,0.2148
 policy_to_fiscal,3,2,0.4103

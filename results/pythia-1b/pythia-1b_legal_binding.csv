@@ -169,7 +169,7 @@ plea_to_guilty,2,0,0.4596
 plea_to_guilty,2,6,0.2839
 plea_to_guilty,3,3,0.4633
 plea_to_guilty,3,5,0.9477
-plea_to_guilty,3,6,0.5997
+plea_to_guilty,3,6,0.5996
 plea_to_guilty,3,7,0.2183
 plea_to_guilty,4,0,0.3212
 plea_to_guilty,5,5,0.2051
@@ -342,7 +342,7 @@ performance_to_specific,2,2,0.3442
 performance_to_specific,2,6,0.2209
 performance_to_specific,3,5,0.9789
 performance_to_specific,3,6,0.7964
-performance_to_specific,3,7,0.4819
+performance_to_specific,3,7,0.482
 performance_to_specific,6,3,0.543
 performance_to_specific,14,1,0.3546
 injunction_to_preliminary,0,1,0.7398
@@ -453,7 +453,7 @@ venue_to_proper,13,4,0.4727
 venue_to_proper,14,5,0.2514
 infringement_to_patent,0,0,0.2278
 infringement_to_patent,0,1,0.9696
-infringement_to_patent,0,3,0.2628
+infringement_to_patent,0,3,0.2627
 infringement_to_patent,0,5,0.6824
 infringement_to_patent,0,7,0.5014
 infringement_to_patent,1,0,0.4083
@@ -470,7 +470,7 @@ infringement_to_patent,2,6,0.3955
 infringement_to_patent,2,7,0.4379
 infringement_to_patent,3,4,0.2045
 infringement_to_patent,3,5,0.9164
-infringement_to_patent,3,6,0.4037
+infringement_to_patent,3,6,0.4038
 infringement_to_patent,6,3,0.7244
 infringement_to_patent,7,6,0.341
 infringement_to_patent,8,7,0.2946
@@ -711,7 +711,7 @@ witness_to_expert,0,1,0.8294
 witness_to_expert,0,3,0.9463
 witness_to_expert,0,5,0.5533
 witness_to_expert,0,7,0.508
-witness_to_expert,1,0,0.6734
+witness_to_expert,1,0,0.6733
 witness_to_expert,1,3,0.6625
 witness_to_expert,1,4,0.7545
 witness_to_expert,1,6,0.3721

@@ -252,7 +252,7 @@ cup_to_tea,0,16,0.295
 cup_to_tea,0,18,0.2427
 cup_to_tea,1,0,0.2093
 cup_to_tea,1,2,0.2983
-cup_to_tea,1,6,0.3738
+cup_to_tea,1,6,0.3737
 cup_to_tea,1,9,0.4037
 cup_to_tea,1,10,0.2601
 cup_to_tea,1,19,0.3347
@@ -505,7 +505,7 @@ cheese_to_grilled,3,14,0.5668
 cheese_to_grilled,3,18,0.2551
 cheese_to_grilled,4,0,0.2845
 cheese_to_grilled,4,1,0.5877
-cheese_to_grilled,4,2,0.7401
+cheese_to_grilled,4,2,0.7402
 cheese_to_grilled,4,3,0.2377
 cheese_to_grilled,4,13,0.2552
 cheese_to_grilled,5,3,0.61
@@ -864,7 +864,7 @@ juice_to_orange,9,17,0.5059
 juice_to_orange,10,6,0.5406
 juice_to_orange,10,7,0.7317
 juice_to_orange,10,13,0.8482
-juice_to_orange,10,16,0.3178
+juice_to_orange,10,16,0.3179
 juice_to_orange,11,5,0.4158
 juice_to_orange,12,12,0.9996
 juice_to_orange,13,0,0.3652
@@ -874,7 +874,7 @@ juice_to_orange,14,1,0.9999
 juice_to_orange,14,5,0.4321
 juice_to_orange,14,17,0.341
 juice_to_orange,15,7,0.462
-juice_to_orange,15,19,0.9719
+juice_to_orange,15,19,0.972
 juice_to_orange,16,11,0.2015
 juice_to_orange,16,14,0.3744
 juice_to_orange,16,18,0.2055
@@ -1512,7 +1512,7 @@ wave_to_tidal,12,12,0.9992
 wave_to_tidal,12,15,0.267
 wave_to_tidal,13,0,0.7941
 wave_to_tidal,13,10,0.9659
-wave_to_tidal,13,17,0.6693
+wave_to_tidal,13,17,0.6692
 wave_to_tidal,13,18,0.2511
 wave_to_tidal,14,1,0.9996
 wave_to_tidal,14,10,0.4252
@@ -1890,7 +1890,7 @@ clock_to_alarm,6,16,0.5355
 clock_to_alarm,7,4,0.9154
 clock_to_alarm,7,6,0.8529
 clock_to_alarm,7,9,0.2342
-clock_to_alarm,7,14,0.7233
+clock_to_alarm,7,14,0.7232
 clock_to_alarm,7,15,0.3301
 clock_to_alarm,8,0,0.7407
 clock_to_alarm,8,7,0.2556
@@ -2877,7 +2877,7 @@ throat_to_sore,3,14,0.3487
 throat_to_sore,3,18,0.2599
 throat_to_sore,4,0,0.3597
 throat_to_sore,4,1,0.7751
-throat_to_sore,4,2,0.6174
+throat_to_sore,4,2,0.6175
 throat_to_sore,4,3,0.3032
 throat_to_sore,4,10,0.4564
 throat_to_sore,5,3,0.4128
