@@ -24,3 +24,8 @@ venv/
 .DS_Store
 .idea/
 .vscode/
+
+.claude
+analysis/
+DECISIONS.md
+CLAUDE.md
