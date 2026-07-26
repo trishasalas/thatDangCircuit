@@ -52,7 +52,7 @@ The binding–capability correlation that motivated this study was established b
 
 ## Citing
 
-See `CITATION.cff`. Cite the archived release: Salas, T. (2026). *thatDangCircuit* (v1.0.0) [Software and data]. Zenodo. https://doi.org/10.5281/zenodo.21604592
+See `CITATION.cff`. Cite the archived release: Salas, T. (2026). *thatDangCircuit* (v1.0.0) [Software and data]. Zenodo. https://doi.org/10.5281/zenodo.21604593 — or cite all versions via the concept DOI, 10.5281/zenodo.21604592.
 
 ## License
 
