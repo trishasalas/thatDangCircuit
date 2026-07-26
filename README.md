@@ -2,7 +2,7 @@
 
 **A mechanistic study of noun-noun compound binding that went looking for a circuit and found, carefully, that there isn't one.**
 
-<!-- DOI badge — paste after Zenodo mints: [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.XXXXXXX.svg)](https://doi.org/10.5281/zenodo.XXXXXXX) -->
+[![DOI](https://zenodo.org/badge/1267817772.svg)](https://doi.org/10.5281/zenodo.21604592)
 
 ## The question
 
@@ -52,7 +52,7 @@ The binding–capability correlation that motivated this study was established b
 
 ## Citing
 
-See `CITATION.cff`. Once the Zenodo DOI is minted, cite the archived release rather than the repository head.
+See `CITATION.cff`. Cite the archived release: Salas, T. (2026). *thatDangCircuit* (v1.0.0) [Software and data]. Zenodo. https://doi.org/10.5281/zenodo.21604592
 
 ## License
 
