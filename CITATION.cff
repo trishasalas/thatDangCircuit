@@ -1,0 +1,28 @@
+cff-version: 1.2.0
+message: "If you use this software or data, please cite it using the metadata below."
+title: "thatDangCircuit"
+abstract: "A mechanistic study of noun-noun compound binding in GPT-2 (small–XL) and Pythia (1B, 2.8B), reporting negative localization results: binding capacity is distributed and redundant, not circuit-localized."
+authors:
+  - family-names: "Salas"
+    given-names: "Trisha"
+    orcid: "https://orcid.org/0000-0000-0000-0000"  # TODO Trisha: paste your real ORCID
+version: "1.0.0"
+doi: "10.5281/zenodo.21604593"
+date-released: "2026-07-26"
+repository-code: "https://github.com/trishasalas/thatDangCircuit"
+license:
+  - MIT
+  - CC-BY-4.0
+keywords:
+  - mechanistic interpretability
+  - attention heads
+  - compound binding
+  - ablation
+  - activation steering
+  - GPT-2
+  - Pythia
+  - negative results
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.21604592"
+    description: "Concept DOI — cites all versions, resolves to latest."
