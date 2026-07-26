@@ -26,6 +26,5 @@ venv/
 .vscode/
 
 .claude
-analysis/
 DECISIONS.md
 CLAUDE.md
